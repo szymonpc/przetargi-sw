@@ -2182,6 +2182,16 @@
   "bzp:08df60e0-8ee2-3408-2a2b-3b0001dacd8d",
   "bzp:08df60e1-f82b-370b-2a2b-3b0001dacdc7",
   "bzp:08df60e4-95b5-fa3e-2a2b-3b0001dace42",
+  "bzp:08df60ef-413f-f8c0-2a2b-3b0001dacfbf",
+  "bzp:08df60ef-b2aa-bbd2-2a2b-3b0001dacfcb",
+  "bzp:08df60f0-ad46-eb35-2a2b-3b0001dacff3",
+  "bzp:08df60fa-58a4-42eb-2a2b-3b0001dad10a",
+  "bzp:08df60fb-ba61-8e7c-2a2b-3b0001dad12a",
+  "bzp:08df60fd-2eaa-0132-2a2b-3b0001dad142",
+  "bzp:08df610a-ea41-5bd2-2a2b-3b0001dad1a1",
+  "bzp:08df610f-d161-5151-2a2b-3b0001dad1ac",
+  "bzp:08df611d-7b1c-aa1c-2a2b-3b0001dad1b9",
+  "bzp:08df6126-25fd-429d-2a2b-3b0001dad1ca",
   "ted:681558-2026",
   "ted:681611-2026",
   "ted:681656-2026",
@@ -3217,6 +3227,11 @@
   "ted:898800-2026",
   "ted:898840-2026",
   "ted:899046-2026",
+  "ted:899649-2026",
+  "ted:900249-2026",
+  "ted:900314-2026",
+  "ted:902693-2026",
+  "ted:903111-2026",
   "www:2ba2cc69820434d5",
   "www:57e6476db571bb23",
   "www:98e621a34eac657c",
@@ -3224,12 +3239,12 @@
   "www:cbbae31035212071"
  ],
  "strony": {
-  "https://bip.gminaostroda.pl": "2026-12-23T11:54:09.934106+00:00",
-  "https://www.ostroda.pl": "2026-12-23T11:54:13.123908+00:00",
-  "https://bipspostroda.warmia.mazury.pl": "2026-12-23T11:54:16.640209+00:00",
-  "https://platformazakupowa.pl/pn/rdlp_olsztyn": "2026-12-23T11:54:18.161003+00:00",
-  "https://bip.olsztyn.eu": "2026-12-23T11:54:32.888081+00:00",
-  "https://zdw.olsztyn.pl": "2026-12-23T11:54:35.433660+00:00"
+  "https://bip.gminaostroda.pl": "2026-12-24T11:59:20.179907+00:00",
+  "https://www.ostroda.pl": "2026-12-24T11:59:22.910943+00:00",
+  "https://bipspostroda.warmia.mazury.pl": "2026-12-24T11:59:25.993184+00:00",
+  "https://platformazakupowa.pl/pn/rdlp_olsztyn": "2026-12-24T11:59:28.250827+00:00",
+  "https://bip.olsztyn.eu": "2026-12-24T11:59:43.240189+00:00",
+  "https://zdw.olsztyn.pl": "2026-12-24T11:59:45.691447+00:00"
  },
- "ostatni_przeglad": "2026-12-23T11:53:29.948396+00:00"
+ "ostatni_przeglad": "2026-12-24T11:58:49.285556+00:00"
 }
