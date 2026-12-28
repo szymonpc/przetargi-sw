@@ -1,10 +1,178 @@
-# Przetargi SW Sp. z o.o. – 2026-12-25
+# Przetargi SW Sp. z o.o. – 2026-12-28
 
-Nowe: **0** · Aktywne łącznie: **556**
+Nowe: **21** · Aktywne łącznie: **512**
 
 ## Nowe od ostatniego przeglądu
 
-_Brak._
+### [A] Świadczenie w okresie od 1 lutego 2027 roku do 31 grudnia 2027 roku usług transportu uczniów niepełnosprawnych do i z jednostek oświatowych.
+- Branża: metal
+- Źródło: BZP · Zamawiający: Gminny Zespół Oświaty w Chojnicach (Chojnice, pomorskie)
+- Termin ofert: **2027-01-05 11:00** · opublikowano: 2026-12-28 11:08
+- Wartość: 485363,88 PLN
+- CPV: 60130000
+- Dopasowanie: niepełnospraw
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64d2-eeb3-ce59-2a2b-3b0001dadae7
+
+### [A] „Kompleksowe odbieranie i zagospodarowanie odpadów komunalnych z domków letniskowych oraz innych nieruchomości wykorzystywanych na cele rekreacyjno-wypoczynkowe z terenu Gminy Chodecz w 2027 roku.”
+- Branża: metal + nawierzchnie
+- Źródło: BZP · Zamawiający: MIASTO I GMINA CHODECZ (Chodecz, kujawsko-pomorskie)
+- Termin ofert: **2027-01-07 08:00** · opublikowano: 2026-12-28 11:34
+- CPV: 90500000, 90511000, 90512000, 90513100
+- Dopasowanie: zagospodarowan, ogrodzen
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64d6-8021-6021-2a2b-3b0001dadb93
+
+### [A] Rozbudowa drogi gminnej ul. Chłopskiej w miejscowości Pępowo
+- Branża: nawierzchnie
+- Źródło: BZP · Zamawiający: Gmina Żukowo (Żukowo, pomorskie)
+- Termin ofert: **2027-01-14 08:00** · opublikowano: 2026-12-28 13:41
+- CPV: 45233140, 45100000, 45233120, 45233222, 45316110, 45314000, 45232130, 45247110
+- Dopasowanie: układanie chodników
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64e8-3c87-e0a4-2a2b-3b0001daded0
+
+### [A] Termomodernizacja budynku dydaktycznego w II Liceum Ogólnokształcącym w Starogardzie Gdańskim
+- Branża: metal + nawierzchnie
+- Źródło: BZP · Zamawiający: POWIAT STAROGARDZKI (Starogard Gdański, pomorskie)
+- Termin ofert: **2027-01-14 09:00** · opublikowano: 2026-12-28 08:20
+- CPV: 45000000, 45111300, 45443000, 45262100, 45421100, 45442100, 45261210, 45321000, 45421146, 45432110, 45233250, 45342000
+- Dopasowanie: nawierzchnie (poza drogami), stolarka i ślusarka budowlana, wznoszenie ogrodzeń
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64bb-6505-f851-2a2b-3b0001dad6b1
+
+### [A] Przebudowa drogi powiatowej nr 2339C Żnin – Ostrówce – Szczepanowo 
+od km 0+000 do km 2+000, dł. 2,0 km
+- Branża: nawierzchnie
+- Źródło: BZP · Zamawiający: Zarząd Dróg Powiatowych w Żninie z siedzibą w Podgórzynie (Żnin, kujawsko-pomorskie)
+- Termin ofert: **2027-01-15 08:00** · opublikowano: 2026-12-28 13:34
+- CPV: 45000000, 45233140, 45111200, 45233220, 45233222, 45232130, 45231300, 45233290
+- Dopasowanie: układanie chodników, kostki betonow, nawierzchni z kostki
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64e7-5896-4db8-2a2b-3b0001dadeae
+
+### [A] Termomodernizacja świetlicy wiejskiej w Lubieszewie gmina Nowy Dwór Gdański
+- Branża: metal + nawierzchnie
+- Źródło: BZP · Zamawiający: Gmina Nowy Dwór Gdański (Nowy Dwór Gdański, pomorskie)
+- Termin ofert: **2027-01-15 09:00** · opublikowano: 2026-12-28 12:39
+- CPV: 45000000, 45223210, 45300000, 45400000, 45421000, 45111291, 45111200
+- Dopasowanie: roboty konstrukcyjne, stolarka i ślusarka budowlana, zagospodarowanie terenu, pochyln, poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64df-9813-d00a-2a2b-3b0001dadd46
+
+### [A] Przebudowa kompleksów sportowych „Moje Boisko – Orlik 2012” na terenie gminy Mogilno
+- Branża: metal
+- Źródło: BZP · Zamawiający: MOGILNO SPORT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ (Mogilno, kujawsko-pomorskie)
+- Termin ofert: **2027-01-18 10:00** · opublikowano: 2026-12-28 12:23
+- CPV: 45212220
+- Dopasowanie: boisk, ogrodzen, piłkochwyt
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64dd-6c3f-d43f-2a2b-3b0001dadcdb
+
+### [A] Polska – Roboty w zakresie naprawy dróg – „Naprawy (remonty) nawierzchni utwardzonych dróg i chodników, remonty oznakowania pionowego i poziomego ulic miasta Iławy zarządzanych przez Burmistrza Miasta Iławy w roku 2027
+- Branża: nawierzchnie
+- Źródło: TED · Zamawiający: GMINA MIEJSKA IŁAWA (Iława, warmińsko-mazurskie)
+- Termin ofert: **2027-01-18+01:00** · opublikowano: 2026-12-28
+- CPV: 45233142, 45233222, 45233221, 45233000, 45233290, 34992200
+- Dopasowanie: układanie chodników, chodnik, nawierzchni
+- Link: https://ted.europa.eu/pl/notice/-/detail/904218-2026
+
+### [A] Polska – Usługi w zakresie napraw i konserwacji pojazdów silnikowych i podobnego sprzętu oraz podobne usługi – Świadczenie usług serwisowych na lata 2027-2029 dla pojazdów służbowych będących w dyspozycji CBA na terenie Bydgoszczy, Krakowa i Lublina
+- Branża: metal
+- Źródło: TED · Zamawiający: Centralne Biuro Antykorupcyjne (Warszawa, kujawsko-pomorskie)
+- Termin ofert: **2027-01-22+01:00** · opublikowano: 2026-12-28
+- CPV: 50110000, 50110000, 50110000, 50110000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/904023-2026
+
+### [A] Polska – Bransoletki identyfikacyjne – Zakup i sukcesywna dostawa druków szpitalnych, papieru, wizytówek, opasek i etykiet laboratoryjnych
+- Branża: nawierzchnie
+- Źródło: TED · Zamawiający: Państwowy Instytut Medyczny Ministerstwa Spraw Wewnętrznych i Administracji (Warszawa, mazowieckie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 22455100, 30190000, 30197644, 30199730, 22852100, 30192000
+- Dopasowanie: opasek
+- Link: https://ted.europa.eu/pl/notice/-/detail/903567-2026
+
+### [A] Polska – Usługi naprawcze i konserwacyjne – Wykonywanie usług konserwacji budynków internatowych i kwater internatowych znajdujących się w obszarze działania Oddziału Terenowego Warmińsko - Mazurskiego
+- Branża: metal
+- Źródło: TED · Zamawiający: AMW Towarzystwo Budownictwa Społecznego "KWATERA" Sp. z o.o. (Warszawa, warmińsko-mazurskie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 50000000, 50700000, 44190000, 44411000, 31500000, 50000000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/903778-2026
+
+### [A] Polska – Usługi w zakresie napraw i konserwacji instalacji budynkowych – Świadczenie usług w zakresie wykonywania prac konserwacyjnych, drobnych – bieżących napraw oraz prowadzenia pogotowia technicznego w zasobach administrowanych przez ZGM Toruń.
+- Branża: metal
+- Źródło: TED · Zamawiający: Zakład Gospodarki Mieszkaniowej (Toruń, kujawsko-pomorskie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 50700000, 50700000, 50700000, 50700000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/903841-2026
+
+### [A] Polska – Usługi w zakresie napraw i konserwacji centralnego ogrzewania – Wykonywanie usługi konserwacji węzłów cieplnych w budynkach mieszkalnych i internatowych znajdujących się w obszarze działania Oddziału Terenowego Warmińsko - Mazurskiego.
+- Branża: metal
+- Źródło: TED · Zamawiający: AMW Towarzystwo Budownictwa Społecznego "KWATERA" Sp. z o.o. (Warszawa, warmińsko-mazurskie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 50720000, 50700000, 44620000, 50720000, 50720000, 50720000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/904336-2026
+
+### [A] Polska – Usługi naprawcze i konserwacyjne – Wykonywanie usług konserwacji nieruchomości zabudowanych położonych przy ul. Tymiankowej 5, 7, 9, 11, 13, 15 w Osielsku
+- Branża: metal
+- Źródło: TED · Zamawiający: AMW Towarzystwo Budownictwa Społecznego "KWATERA" Sp. z o.o. (Warszawa, kujawsko-pomorskie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 50000000, 50700000, 44190000, 44411000, 31500000, 50000000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/904640-2026
+
+### [A] Polska – Usługi wywozu odpadów – Odbiór, transport i zagospodarowanie odpadów komunalnych z nieruchomości zamieszkałych z terenu Gminy Wolanów
+- Branża: nawierzchnie
+- Źródło: TED · Zamawiający: Gmina Wolanów (Wolanów, mazowieckie)
+- Termin ofert: **2027-01-29+01:00** · opublikowano: 2026-12-28
+- CPV: 90511000, 90000000, 90512000, 90513100, 90500000, 90533000
+- Dopasowanie: zagospodarowan
+- Link: https://ted.europa.eu/pl/notice/-/detail/904764-2026
+
+### [A] Modernizacja ul. Cichej w Stasim Lesie
+- Branża: metal + nawierzchnie
+- Źródło: BZP · Zamawiający: Miasto i Gmina Serock (Serock, mazowieckie)
+- Termin ofert: **2027-02-05 10:30** · opublikowano: 2026-12-28 12:52
+- CPV: 45233123, 45111200, 45233200, 45233140, 45233120, 45100000, 45233220, 45233222, 45233000, 45233150
+- Dopasowanie: różne nawierzchnie, układanie chodników, brukarsk, ogrodzen
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64e1-689b-31e6-2a2b-3b0001dadda4
+
+### [B] Zarządzanie obiektem sportowo-rekreacyjnym STOCZNIOWIEC w Płocku; MOSiR 17/2026
+- Branża: metal
+- Źródło: BZP · Zamawiający: Miejski Ośrodek Sportu i Rekreacji Płock Sp. z o.o. (Płock, mazowieckie)
+- Termin ofert: **2027-01-07 11:00** · opublikowano: 2026-12-28 10:11
+- CPV: 70330000, 70332000
+- Dopasowanie: poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64cb-027f-d70e-2a2b-3b0001dad987
+
+### [B] Wykonanie audytów efektywności energetycznej dla budynków przy ul. Pasteura 5 w Malborku, ul. Australijskiej 1 w Gdyni oraz ul. Narutowicza 1 w Ustce, ...
+- Branża: metal
+- Źródło: BZP · Zamawiający: Agencja Mienia Wojskowego (Warszawa, mazowieckie)
+- Termin ofert: **2027-01-13 09:00** · opublikowano: 2026-12-28 07:44
+- CPV: 71314300
+- Dopasowanie: poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64b6-569a-3a08-2a2b-3b0001dad5f6
+
+### [B] Rozbudowa Brodnickiego Domu Kultury o sale widowiskowo-teatralną
+- Branża: metal
+- Źródło: BZP · Zamawiający: Gmina Miasta Brodnicy (Brodnica, kujawsko-pomorskie)
+- Termin ofert: **2027-01-13 09:00** · opublikowano: 2026-12-28 12:33
+- CPV: 45000000, 45100000, 45330000, 45400000, 45310000
+- Dopasowanie: konstrukcji stalow
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64de-c9a9-6130-2a2b-3b0001dadd20
+
+### [B] Modernizacja lądowiska dla śmigłowców przy Szpitalnym Oddziale Ratunkowym w Zespole Opieki Zdrowotnej w Brodnicy
+- Branża: metal
+- Źródło: BZP · Zamawiający: Zespół Opieki Zdrowotnej w Brodnicy (Brodnica, kujawsko-pomorskie)
+- Termin ofert: **2027-01-13 09:00** · opublikowano: 2026-12-28 13:09
+- CPV: 45000000, 45220000, 45310000, 45450000, 34997200, 35110000
+- Dopasowanie: poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64e3-d8e7-c20d-2a2b-3b0001dade13
+
+### [B] Wymiana instalacji elektrycznych w lokalach mieszkalnych AMW OReg. Gdynia
+- Branża: metal
+- Źródło: BZP · Zamawiający: Agencja Mienia Wojskowego (Warszawa, mazowieckie)
+- Termin ofert: **2027-01-19 09:00** · opublikowano: 2026-12-28 09:19
+- CPV: 45310000
+- Dopasowanie: poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64c3-b5f3-c9a5-2a2b-3b0001dad800
 
 ## Wszystkie aktywne
 
@@ -24,30 +192,6 @@ _Brak._
 - Dopasowanie: roboty konstrukcyjne
 - Link: https://ted.europa.eu/pl/notice/-/detail/884055-2026
 
-### [A] Polska – Roboty remontowe i renowacyjne – Przebudowa dawnego magazynu chloru związana z adaptacją obiektu na cele warsztatowo – magazynowe zlokalizowanego na Stacji Pomp Rzecznych, ul. Czerniakowska 124, Dzielnica Śródmieście, w Warszawie
-- Branża: metal
-- Źródło: TED · Zamawiający: Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji w m. st. Warszawie S.A. (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-01+01:00** · opublikowano: 2026-11-25
-- CPV: 45453000, 45100000, 45200000, 45400000, 45300000, 45453000
-- Dopasowanie: magazyn
-- Link: https://ted.europa.eu/pl/notice/-/detail/817832-2026
-
-### [A] Polska – Urządzenia medyczne – Zakup, dostawa i montaż nowoczesnego toru wizyjnego i zestawów narzędzi laparoskopowych na potrzeby Mazowieckiego Szpitala Specjalistycznego im. dr. Józefa Psarskiego w Ostrołęce w ramach realizacji zadania pod nazwą „Wzrost dostępności i jakości świadczeń z zakresu ch
-- Branża: metal
-- Źródło: TED · Zamawiający: Mazowiecki Szpital Specjalistyczny im. dr. Józefa Psarskiego w Ostrołęce (Ostrołęka, mazowieckie)
-- Termin ofert: **2026-12-02+01:00** · opublikowano: 2026-11-25
-- CPV: 33100000, 33000000, 33169400, 33162000, 33162200, 33100000
-- Dopasowanie: dostępnoś
-- Link: https://ted.europa.eu/pl/notice/-/detail/817918-2026
-
-### [A] Polska – Sprężyny – Dostawa sprężyn metalowo-gumowych, stożkowych
-- Branża: metal
-- Źródło: TED · Zamawiający: POLREGIO S.A. (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-02+01:00** · opublikowano: 2026-11-27
-- CPV: 44550000, 44550000
-- Dopasowanie: metalow
-- Link: https://ted.europa.eu/pl/notice/-/detail/827960-2026
-
 ### [A] Polska – Usługi wywozu odpadów – Odbiór i zagospodarowanie odpadów komunalnych z terenu Gminy Rząśnik 2027r.
 - Branża: nawierzchnie
 - Źródło: TED · Zamawiający: Gmina Rząśnik (Rząśnik, mazowieckie)
@@ -55,54 +199,6 @@ _Brak._
 - CPV: 90511000, 90500000, 90510000
 - Dopasowanie: zagospodarowan
 - Link: https://ted.europa.eu/pl/notice/-/detail/838424-2026
-
-### [A] Polska – Roboty budowlane – Budowa drogi rowerowej w ul. Bielskiej w ramach zadania „Rozwój infrastruktury mobilności indywidualnej na terenie miasta Płocka” i „Przebudowa ulicy Bielskiej”
-- Branża: metal
-- Źródło: TED · Zamawiający: MIEJSKI ZARZĄD DRÓG JEDNOSTKA BUDŻETOWA (Płock, mazowieckie)
-- Termin ofert: **2026-12-04+01:00** · opublikowano: 2026-11-25
-- CPV: 45000000, 45233120, 45231300, 45232130, 45316000, 45112710
-- Dopasowanie: rowerow
-- Link: https://ted.europa.eu/pl/notice/-/detail/820343-2026
-
-### [A] Polska – Urządzenia diagnostyczne – Zakup zestawu urządzeń pomiarowych i monitorujących dla potrzeb uruchomienia Domowej Poradni Ambulatoryjnej -Zestaw urządzeń do pomiaru glikemii, Zestaw opasek monitorujących, Przenośne USG
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Państwowy Instytut Medyczny Ministerstwa Spraw Wewnętrznych i Administracji (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-04+01:00** · opublikowano: 2026-11-27
-- CPV: 33124100, 33100000, 33195000, 64200000, 33112200, 33124100
-- Dopasowanie: opasek
-- Link: https://ted.europa.eu/pl/notice/-/detail/825569-2026
-
-### [A] Polska – Usługi związane z odpadami – Odbiór i zagospodarowanie odpadów komunalnych od właścicieli nieruchomości zamieszkałych z terenu Gminy i Miasta Żuromin
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Gmina i Miasto Żuromin (Żuromin, mazowieckie)
-- Termin ofert: **2026-12-04+01:00** · opublikowano: 2026-11-27
-- CPV: 90500000, 90511300, 90512000, 90513100, 90500000, 90511300
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/826924-2026
-
-### [A] Polska – Usługi związane z odpadami – Odbiór i zagospodarowanie odpadów komunalnych od właścicieli nieruchomości, na których zamieszkują mieszkańcy, położonych na terenie Gminy Raba Wyżna w okresie od 01.01.2027 r. do 31.12.2027 r.
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Gmina Raba Wyżna (Raba Wyżna, mazowieckie)
-- Termin ofert: **2026-12-04+02:00** · opublikowano: 2026-11-25
-- CPV: 90500000, 90500000
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/817593-2026
-
-### [A] Polska – Materiały medyczne – Dostawa specjalistycznego sprzętu medycznego do Magazynów UCK WUM.
-- Branża: metal
-- Źródło: TED · Zamawiający: Uniwersyteckie Centrum Kliniczne Warszawskiego Uniwersytetu Medycznego (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-07+01:00** · opublikowano: 2026-11-25
-- CPV: 33140000, 33140000, 33140000, 33140000, 33140000, 33140000
-- Dopasowanie: magazyn
-- Link: https://ted.europa.eu/pl/notice/-/detail/819190-2026
-
-### [A] Polska – Usługi wywozu odpadów pochodzących z gospodarstw domowych – „Odbieranie i zagospodarowanie odpadów komunalnych z nieruchomości zamieszkałych na terenie Gminy Małkinia Górna w latach 2027 - 2028”
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Gmina Małkinia Górna (Małkinia Górna, mazowieckie)
-- Termin ofert: **2026-12-07+01:00** · opublikowano: 2026-11-27
-- CPV: 90513100, 90512000, 90511000, 90533000, 90500000, 90513100
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/825592-2026
 
 ### [A] Polska – Roboty budowlane – Budowa kompleksu sportowego w Regułach – etap 0
 - Branża: metal + nawierzchnie
@@ -120,14 +216,6 @@ _Brak._
 - Dopasowanie: zagospodarowan
 - Link: https://ted.europa.eu/pl/notice/-/detail/833520-2026
 
-### [A] Polska – Urządzenia sieciowe – Dostawa oraz wdrożenie wysokodostępnej bramki wirtualnej sieci prywatnej (VPN)
-- Branża: metal
-- Źródło: TED · Zamawiający: Centrum e-Zdrowia (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-08+01:00** · opublikowano: 2026-11-25
-- CPV: 32420000, 48000000, 32424000, 30236000, 72000000, 32420000
-- Dopasowanie: bram
-- Link: https://ted.europa.eu/pl/notice/-/detail/819284-2026
-
 ### [A] Polska – Usługi w zakresie napraw i konserwacji oraz podobne usługi dotyczące kolei i innego sprzętu – Remont sieci trakcyjnej na terenie bocznicy POLREGIO S.A. ZNT Kruszewiec.
 - Branża: metal
 - Źródło: TED · Zamawiający: POLREGIO S.A. (Warszawa, mazowieckie)
@@ -143,14 +231,6 @@ _Brak._
 - CPV: 90500000, 90511000, 90513100, 90512000, 90511200, 90500000
 - Dopasowanie: zagospodarowan
 - Link: https://ted.europa.eu/pl/notice/-/detail/836195-2026
-
-### [A] Polska – Roboty w zakresie budowy dróg – ROZBUDOWA DROGI POWIATOWEJ NR 1049C, DROGA NR 56 – NOWY JASINIEC (GRANICA POWIATU) SEROCK - ŁOWIN WRAZ Z BUDOWĄ DROGI ROWEROWEJ W RAMACH MIĘDZYNARODOWEJ DROGI ROWEROWEJ R1 – ETAP I
-- Branża: metal + nawierzchnie
-- Źródło: TED · Zamawiający: Zarząd Dróg Powiatowych w Bydgoszczy (Bydgoszcz, kujawsko-pomorskie)
-- Termin ofert: **2026-12-09+01:00** · opublikowano: 2026-11-26
-- CPV: 45233120, 45233162, 45233220, 45111200, 45220000, 45316110
-- Dopasowanie: ścieżki rowerowe, rowerow, ogrodzen
-- Link: https://ted.europa.eu/pl/notice/-/detail/823316-2026
 
 ### [A] Polska – Usługi w zakresie napraw i konserwacji generatorów – MODERNIZACJA GENERATORÓW Z BLOKÓW NR 6, 7 I 9 W 2027 ROKU
 - Branża: metal
@@ -168,30 +248,6 @@ _Brak._
 - Dopasowanie: opasek
 - Link: https://ted.europa.eu/pl/notice/-/detail/840722-2026
 
-### [A] Polska – Materiały medyczne – Dostawa kompresów gazowych jałowych i niejałowych, opasek dzianych i elastycznych jałowych i niejałowych, opasek kohezyjnych, tupferów, setonów, opatrunku ocznego jałowy, kompresów uciskowych do hemostazy (...) DZPUCK.262.185.2026
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Uniwersyteckie Centrum Kliniczne Warszawskiego Uniwersytetu Medycznego (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-10+01:00** · opublikowano: 2026-11-26
-- CPV: 33140000, 33140000, 33140000, 33140000, 33140000, 33140000
-- Dopasowanie: opasek
-- Link: https://ted.europa.eu/pl/notice/-/detail/822293-2026
-
-### [A] Polska – Roboty budowlane – „Termomodernizacja budynku Ochotniczej Straży Pożarnej w Smolnie”
-- Branża: metal
-- Źródło: TED · Zamawiający: Urząd Gminy Puck (Puck, pomorskie)
-- Termin ofert: **2026-12-10+01:00** · opublikowano: 2026-11-26
-- CPV: 45000000, 45111300, 45100000, 45113000, 45220000, 45262110
-- Dopasowanie: stolarka i ślusarka budowlana
-- Link: https://ted.europa.eu/pl/notice/-/detail/822759-2026
-
-### [A] Polska – Roboty budowlane – „Termomodernizacja budynku Ochotniczej Straży Pożarnej w Smolnie”
-- Branża: metal
-- Źródło: TED · Zamawiający: Urząd Gminy Puck (Puck, pomorskie)
-- Termin ofert: **2026-12-10+01:00** · opublikowano: 2026-11-27
-- CPV: 45000000, 45111300, 45100000, 45113000, 45220000, 45262110
-- Dopasowanie: stolarka i ślusarka budowlana
-- Link: https://ted.europa.eu/pl/notice/-/detail/824590-2026
-
 ### [A] Polska – Urządzenia sieciowe – Dostawa oraz wdrożenie wysokodostępnej bramki wirtualnej sieci prywatnej (VPN)
 - Branża: metal
 - Źródło: TED · Zamawiający: Centrum e-Zdrowia (Warszawa, mazowieckie)
@@ -207,14 +263,6 @@ _Brak._
 - CPV: 50232200, 50230000, 50232200, 50232200, 50232200, 50232200
 - Dopasowanie: konserwacj
 - Link: https://ted.europa.eu/pl/notice/-/detail/836317-2026
-
-### [A] Polska – Roboty budowlane – Projekt i budowa Centrum Kultury (Miasteczka Kultury) w Ożarowie Mazowieckim na dz. nr ew. 6/214 przy ulicy Sochaczewskiej
-- Branża: metal + nawierzchnie
-- Źródło: TED · Zamawiający: Gmina Ożarów Mazowiecki (Ożarów Mazowiecki, mazowieckie)
-- Termin ofert: **2026-12-11+01:00** · opublikowano: 2026-11-27
-- CPV: 45000000, 71220000, 71000000, 71221000, 71240000, 71320000
-- Dopasowanie: zagospodarowanie terenu, ogrodzen
-- Link: https://ted.europa.eu/pl/notice/-/detail/827123-2026
 
 ### [A] Polska – Usługi czyszczenia i opróżniania kanałów ściekowych – Konserwacja urządzeń odwadniających dróg krajowych, wojewódzkich i powiatowych na terenie m.st. Warszawy oraz eksploatacji separatorów wraz z odbiorem, transportem i utylizacją odpadów na terenie m.st. Warszawy Część 1: Rejon I – Żolibor
 - Branża: metal
@@ -248,30 +296,6 @@ _Brak._
 - Dopasowanie: instalowanie konstrukcji metalowych, roboty konstrukcyjne
 - Link: https://ted.europa.eu/pl/notice/-/detail/844629-2026
 
-### [A] Polska – Usługi w zakresie konserwacji i wsparcia systemów – Świadczenie usługi III linii wsparcia i rozwoju Systemu SOFTLAB ERP
-- Branża: metal
-- Źródło: TED · Zamawiający: Centrum Informatyki Resortu Finansów (Radom, mazowieckie)
-- Termin ofert: **2026-12-11+02:00** · opublikowano: 2026-11-26
-- CPV: 72250000, 72611000, 72260000, 72300000, 72230000, 72250000
-- Dopasowanie: konserwacj
-- Link: https://ted.europa.eu/pl/notice/-/detail/821582-2026
-
-### [A] Polska – Usługi związane z odpadami – Odbiór i zagospodarowanie odpadów komunalnych od właścicieli nieruchomości, na których zamieszkują mieszkańcy, położonych w Gminie Raszyn przez okres 21 miesięcy (tj. w okresie od 1 kwietnia 2027 r. do dnia 31 grudnia 2028 r.)
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Gmina Raszyn (Raszyn, mazowieckie)
-- Termin ofert: **2026-12-14+01:00** · opublikowano: 2026-11-26
-- CPV: 90500000, 90512000, 90511000, 90600000, 90000000, 90500000
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/823010-2026
-
-### [A] Polska – Roboty budowlane – Budowa siedziby Zarządu Dróg Powiatowych wraz z infrastrukturą towarzyszącą
-- Branża: metal
-- Źródło: TED · Zamawiający: Powiat Warszawski Zachodni (Ożarów Mazowiecki, mazowieckie)
-- Termin ofert: **2026-12-14+01:00** · opublikowano: 2026-11-27
-- CPV: 45000000, 45220000, 45300000, 45400000, 45210000, 45310000
-- Dopasowanie: stolarka i ślusarka budowlana, ogrodzen, wiat
-- Link: https://ted.europa.eu/pl/notice/-/detail/825864-2026
-
 ### [A] Polska – Usługi wywozu odpadów – Odbieranie i zagospodarowanie odpadów komunalnych od mieszkańców Gminy Orońsko
 - Branża: nawierzchnie
 - Źródło: TED · Zamawiający: GMINA OROŃSKO (Orońsko, mazowieckie)
@@ -303,22 +327,6 @@ _Brak._
 - CPV: 90513100, 90500000, 90533000, 90513100, 90513100
 - Dopasowanie: zagospodarowan
 - Link: https://ted.europa.eu/pl/notice/-/detail/840190-2026
-
-### [A] Polska – Usługi związane z odpadami – Odbiór i zagospodarowanie odpadów komunalnych zmieszanych oraz selektywnie zbieranych od właścicieli nieruchomości zamieszkałych na terenie Gminy Kęsowo
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Gmina Kęsowo (Kęsowo, kujawsko-pomorskie)
-- Termin ofert: **2026-12-15+01:00** · opublikowano: 2026-11-26
-- CPV: 90500000, 90511300, 90513100, 90500000, 90511300, 90513100
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/822547-2026
-
-### [A] Polska – Usługi w zakresie napraw i konserwacji instalacji budynkowych – Świadczenie usług polegających na okresowych przeglądach i ciągłej konserwacji, usuwaniu awarii, usuwaniu usterek, dokonywaniu napraw instalacji i urządzeń elektrycznych w budynku Wydziału Matematyki, Informatyki i Mechaniki pr
-- Branża: metal
-- Źródło: TED · Zamawiający: Uniwersytet Warszawski (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-15+01:00** · opublikowano: 2026-11-26
-- CPV: 50700000, 50711000, 50700000, 50711000
-- Dopasowanie: konserwacj
-- Link: https://ted.europa.eu/pl/notice/-/detail/823795-2026
 
 ### [A] Polska – Roboty budowlane – Zaprojektowanie i wykonanie Robót dla projektu „Modernizacja linii kolejowej nr 353 na odcinku Toruń Główny - Toruń Wschodni wraz z infrastrukturą dworcową oraz budową nowych przystanków kolejowych w Toruniu - BiT City II”
 - Branża: metal
@@ -367,14 +375,6 @@ _Brak._
 - CPV: 45000000, 45111300, 45100000, 45113000, 45220000, 45262110
 - Dopasowanie: stolarka i ślusarka budowlana
 - Link: https://ted.europa.eu/pl/notice/-/detail/855724-2026
-
-### [A] Polska – Usługi w zakresie napraw i konserwacji sprzętu bezpieczeństwa – Konserwacja i naprawa urządzeń ppoż. w tym Systemów Sygnalizacji Pożarowej, Dźwiękowych Systemów Ostrzegawczych, Systemów Oddymiania, Instalacji Tryskaczowej w Domach Studenckich PW
-- Branża: metal
-- Źródło: TED · Zamawiający: Politechnika Warszawska (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-16+01:00** · opublikowano: 2026-11-26
-- CPV: 50610000, 50000000, 50610000, 50000000
-- Dopasowanie: konserwacj
-- Link: https://ted.europa.eu/pl/notice/-/detail/821509-2026
 
 ### [A] Polska – Roboty w zakresie ochrony przybrzeżnej – Budowa zabezpieczenia miejscowości Jastarnia przed powodzią od strony Zatoki Puckiej - Część 3 Odcinek zachodni km ok. 52,80 – 53,90 w formule "zaprojektuj i wybuduj"
 - Branża: nawierzchnie
@@ -471,14 +471,6 @@ _Brak._
 - CPV: 72250000, 72611000, 72260000, 72300000, 72230000, 72250000
 - Dopasowanie: konserwacj
 - Link: https://ted.europa.eu/pl/notice/-/detail/857582-2026
-
-### [A] Polska – Usługi związane z odpadami – Odbiór i zagospodarowanie odpadów komunalnych od właścicieli nieruchomości zamieszkałych oraz właścicieli nieruchomości niezamieszkałych, na których znajdują się domki letniskowe lub innych nieruchomości wykorzystywanych na cele rekreacyjno – wypoczynkowe z tere
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Gmina Izbica Kujawska (Izbica Kujawska, kujawsko-pomorskie)
-- Termin ofert: **2026-12-18+01:00** · opublikowano: 2026-11-26
-- CPV: 90500000, 90513100, 90512000, 90514000, 90533000, 90500000
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/823269-2026
 
 ### [A] Polska – Usługi leśnictwa – Wykonywanie usług z zakresu gospodarki leśnej na terenie Nadleśnictwa Cewice w roku 2027.
 - Branża: metal
@@ -736,78 +728,6 @@ _Brak._
 - Dopasowanie: konserwacj
 - Link: https://ted.europa.eu/pl/notice/-/detail/871608-2026
 
-### [A] Konserwacja dachów budynków zarządzanych przez TBS „Zieleń Miejska” sp. z o.o. w Pruszkowie
-- Branża: metal
-- Źródło: BZP · Zamawiający: TBS Zieleń Miejska Sp.z.o.o. (Pruszków, mazowieckie)
-- Termin ofert: **2026-12-28 08:00** · opublikowano: 2026-12-11 08:45
-- CPV: 45261920
-- Dopasowanie: konserwacj
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5763-2899-8689-2a2b-3b00011e8026
-
-### [A] Przegląd, konserwacja i naprawa sprzętu gastronomicznego
-- Branża: metal
-- Źródło: BZP · Zamawiający: 18 Wojskowy Oddział Gospodarczy (Wejherowo, pomorskie)
-- Termin ofert: **2026-12-28 08:00** · opublikowano: 2026-12-16 12:03
-- CPV: 50882000
-- Dopasowanie: konserwacj
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5b6c-92f9-18b5-2a2b-3b0001da7bee
-
-### [A] Odbiór i zagospodarowanie odpadów komunalnych z nieruchomości położonych na terenie gminy Ceranów
-- Branża: nawierzchnie
-- Źródło: BZP · Zamawiający: Gmina Ceranow (Ceranów, mazowieckie)
-- Termin ofert: **2026-12-28 08:00** · opublikowano: 2026-12-17 12:52
-- CPV: 90500000, 90513100, 90510000, 90533000, 90514000, 90511000, 90512000
-- Dopasowanie: zagospodarowan
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c3c-8feb-634c-2a2b-3b0001da8f23
-
-### [A] Konserwacja budynków i lokali będących własnością i w zarządzie Miasta Włocławek, oraz obsługa pogotowia lokatorskiego w 2027 roku
-- Branża: metal
-- Źródło: BZP · Zamawiający: Administracja Zasobów Komunalnych (Włocławek, kujawsko-pomorskie)
-- Termin ofert: **2026-12-28 08:30** · opublikowano: 2026-12-15 11:44
-- CPV: 50700000
-- Dopasowanie: konserwacj, ślusar
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5aa0-c4bb-357b-2a2b-3b00011ea6e5
-
-### [A] Przebudowa i rozbudowa poradni Centrum Zdrowia Psychicznego dla Dzieci i Młodzieży przy Wojewódzkim Szpitalu Zdrowia Psychicznego im. dr. Józefa Bednarza w Świeciu
-- Branża: metal + nawierzchnie
-- Źródło: BZP · Zamawiający: Wojewódzki Szpital Zdrowia Psychicznego im. dr. Józefa Bednarza w Świeciu (Świecie, kujawsko-pomorskie)
-- Termin ofert: **2026-12-28 09:00** · opublikowano: 2026-12-07 14:52
-- CPV: 45000000, 45111200, 45111291, 45111300, 45200000, 45215140, 45232410, 45233140, 45261320, 45261410, 45300000, 45311000, 45314310, 45320000, 45330000, 45331100, 45331200, 45332000, 45333000, 45400000, 45421111, 45421131, 45421146, 45421152, 45421153, 45430000, 45321000, 45432111, 45442100, 45443000, 09331200
-- Dopasowanie: stolarka i ślusarka budowlana, zagospodarowanie terenu, poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5471-c410-aacb-70de-230001fc4da7
-
-### [A] Adaptacja budynku świetlicy wiejskiej w Grupie – IV postępowanie
-- Branża: metal + nawierzchnie
-- Źródło: BZP · Zamawiający: Gminny Ośrodek Pomocy Społecznej (Dragacz, kujawsko-pomorskie)
-- Termin ofert: **2026-12-28 09:00** · opublikowano: 2026-12-09 10:00
-- CPV: 45000000, 45100000, 45430000, 45450000, 45440000, 45400000, 45233200, 44221100, 44221000, 44221200
-- Dopasowanie: różne nawierzchnie, schodów zewn
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df55db-4653-c493-70de-230001626f84
-
-### [A] Przebudowa i rozbudowa budynku przy ul. Powstańców Warszawskich 22 w Ciechanowie w ramach projektu pn.: „Rewitalizacja budynku użyteczności publicznej na osiedlu Bloki w Ciechanowie”.
-- Branża: nawierzchnie
-- Źródło: BZP · Zamawiający: GMINA MIEJSKA CIECHANÓW (Ciechanów, mazowieckie)
-- Termin ofert: **2026-12-28 09:00** · opublikowano: 2026-12-11 13:23
-- CPV: 45000000, 45100000, 45111200, 45112000, 45112700, 45232130, 45232410, 45233200, 45260000, 45300000, 45310000, 45320000, 45330000, 45331000, 45400000, 71220000, 71320000, 45112710
-- Dopasowanie: różne nawierzchnie
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5789-fd62-eddd-2a2b-3b00011e8897
-
-### [A] Wykonanie kompleksowej usługi polegającej na opracowaniu zawartości, składzie, łamaniu, druku i dostawie Magazynu „Pokolenia” Warszawski Miesięcznik Seniorów
-- Branża: metal
-- Źródło: BZP · Zamawiający: Centrum Aktywności Międzypokoleniowej "Nowolipie" (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-28 09:00** · opublikowano: 2026-12-17 17:29
-- CPV: 92312210, 79822500, 79960000, 79822000, 79821100, 22100000
-- Dopasowanie: magazyn
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c63-44b8-181e-2a2b-3b0001da928c
-
-### [A] Bieżąca konserwacja dróg na terenie Gminy Szczytno w 2027 roku – II postępowanie
-- Branża: metal
-- Źródło: BZP · Zamawiający: Gmina Szczytno (Szczytno, warmińsko-mazurskie)
-- Termin ofert: **2026-12-28 10:00** · opublikowano: 2026-12-17 12:57
-- CPV: 45233142
-- Dopasowanie: konserwacj
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c3d-5898-d0ce-2a2b-3b0001da8f59
-
 ### [A] Zakup używanego strażackiego wozu specjalistycznego z hydrauliczną drabiną SD dla Ochotniczej Straży Pożarnej w Ząbkach
 - Branża: metal
 - Źródło: BZP · Zamawiający: OCHOTNICZA STRAŻ POŻARNA W ZĄBKACH (Ząbki, mazowieckie)
@@ -815,38 +735,6 @@ _Brak._
 - CPV: 34144211, 34144210
 - Dopasowanie: drabin
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5e1f-18ac-63bf-2a2b-3b0001daa2d1
-
-### [A] Polska – Usługi wywozu odpadów – Odbiór i zagospodarowanie odpadów komunalnych od właścicieli nieruchomości zamieszkałych na terenie Miasta Łaskarzew.
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Gmina Miasto Łaskarzew (Łaskarzew, mazowieckie)
-- Termin ofert: **2026-12-28+01:00** · opublikowano: 2026-11-25
-- CPV: 90511000, 90513100, 90512000, 90514000, 90533000, 90511000
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/820055-2026
-
-### [A] Polska – Usługi w zakresie napraw i konserwacji instalacji budynkowych – Wymiana zaworów odcinających mieszkania od mediów, zlokalizowanych w 5 budynkach Skarbu Państwa w Warszawie, Mińsku Mazowieckim i Piasecznie oraz zaworów podpionowych w 2ch budynkach na osiedlu Skarbu Państwa ul Skarbka z Gór 1
-- Branża: metal
-- Źródło: TED · Zamawiający: Agencja Mienia Wojskowego (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-28+01:00** · opublikowano: 2026-11-26
-- CPV: 50700000, 50700000, 50700000, 50700000, 50700000
-- Dopasowanie: konserwacj
-- Link: https://ted.europa.eu/pl/notice/-/detail/820541-2026
-
-### [A] Polska – Usługi związane z odpadami – Postępowanie: Postępowanie nr : ZGOK/PN/57/2026 Odbiór i zagospodarowanie odpadów ulegających biodegradacji o kodzie 20 02 01 ze Stacji Przeładunkowej w Polskiej Wsi gmina Mrągowo
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Zakład Gospodarki Odpadami Komunalnymi Sp. z o.o. w Olsztynie (Olsztyn, warmińsko-mazurskie)
-- Termin ofert: **2026-12-28+01:00** · opublikowano: 2026-11-27
-- CPV: 90500000, 90533000, 90512000, 90500000, 90533000, 90512000
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/826419-2026
-
-### [A] Polska – Usługi związane z odpadami – Postępowanie nr : ZGOK/PN/56/2026 Odbiór i zagospodarowanie odpadów ulegających biodegradacji o kodzie 20 02 01 ze Stacji Przeładunkowej w Medynach gm. Lidzbark Warmiński
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Zakład Gospodarki Odpadami Komunalnymi Sp. z o.o. w Olsztynie (Olsztyn, warmińsko-mazurskie)
-- Termin ofert: **2026-12-28+01:00** · opublikowano: 2026-11-27
-- CPV: 90500000, 90533000, 90512000, 90500000, 90533000, 90512000
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/826563-2026
 
 ### [A] Polska – Usługi związane z odpadami – Odbiór, transport i zagospodarowanie odpadów komunalnych z nieruchomości zamieszkałych na terenie Gminy Krasnosielc w 2027 roku
 - Branża: nawierzchnie
@@ -1059,30 +947,6 @@ w Sułkowicach”
 - CPV: 45000000, 45421100
 - Dopasowanie: stolarka i ślusarka budowlana, poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df55f6-6a29-b680-70de-2300016275aa
-
-### [A] Polska – Lampy i oprawy oświetleniowe – Modernizacja oświetlenia na inteligentne i energooszczędne na terenie Gminy Gołdap pn.: „Modernizacja oświetlenia wraz ze sterowaniem na terenie miasta Gołdap”
-- Branża: metal
-- Źródło: TED · Zamawiający: Gmina Gołdap (Gołdap, warmińsko-mazurskie)
-- Termin ofert: **2026-12-29+01:00** · opublikowano: 2026-11-25
-- CPV: 31520000, 45316110, 45316100, 45310000, 34928510, 71355200
-- Dopasowanie: wyposażenie dróg
-- Link: https://ted.europa.eu/pl/notice/-/detail/820313-2026
-
-### [A] Polska – Meble – Zakup i dostawa mebli do Akademii Marynarki Wojennej II, AMW-KANC.SZP.2712.73.2026
-- Branża: metal
-- Źródło: TED · Zamawiający: Akademia Marynarki Wojennej im. Bohaterów Westerplatte (Gdynia, pomorskie)
-- Termin ofert: **2026-12-29+01:00** · opublikowano: 2026-11-26
-- CPV: 39100000, 39151000, 39132100, 39131100, 39112000, 39113100
-- Dopasowanie: siedziska / ławki
-- Link: https://ted.europa.eu/pl/notice/-/detail/821983-2026
-
-### [A] Polska – Gazety, dzienniki, czasopisma i magazyny – Dostawa prasy polskiej i zagranicznej w Zakładzie Głównym Telewizji Polskiej S.A. w likwidacji w Warszawie oraz w Oddziałach Terenowych Telewizji Polskiej S.A. w likwidacji w okresie 24 miesięcy
-- Branża: metal
-- Źródło: TED · Zamawiający: Telewizja Polska S.A. w likwidacji (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-29+01:00** · opublikowano: 2026-11-27
-- CPV: 22200000, 79980000, 22200000, 22200000, 79980000, 79980000
-- Dopasowanie: magazyn
-- Link: https://ted.europa.eu/pl/notice/-/detail/827623-2026
 
 ### [A] Polska – Usługi w zakresie obsługi parkingów – Świadczenie usługi polegającej na zorganizowaniu i obsłudze Strefy Płatnego Parkowania (SPP) oraz Płatnych Parkingów (PP) na terenie miasta Tczewa w latach 2027-2029
 - Branża: nawierzchnie
@@ -1402,14 +1266,6 @@ w nieruchomościach zarządzanych przez ZGK Szczytno
 - Dopasowanie: niepełnospraw
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6025-1ee8-f1f3-2a2b-3b0001dac0dc
 
-### [A] Polska – Usługi wywozu odpadów – Odbiór i zagospodarowanie odpadów komunalnych z nieruchomości zamieszkałych na terenie gminy Kosów Lacki
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: Gmina Kosów Lacki (Kosów Lacki, mazowieckie)
-- Termin ofert: **2026-12-31+01:00** · opublikowano: 2026-11-26
-- CPV: 90511000, 90511000, 90511300, 90511200, 90512000, 90513000
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/821292-2026
-
 ### [A] Polska – Sprzęt laboratoryjny, optyczny i precyzyjny (z wyjątkiem szklanego) – Sprzęt jednorazowy na potrzeby Z-du Genetyki - nowo przejętej przez SU nr 1
 - Branża: metal
 - Źródło: TED · Zamawiający: Szpital Uniwersytecki nr 1 im. dr. A. Jurasza w Bydgoszczy (Bydgoszcz, kujawsko-pomorskie)
@@ -1516,14 +1372,6 @@ dziennie w tym jeden ciepły.
 - Dopasowanie: zagospodarowanie terenu, podwór, zagospodarowan, konstrukcji stalow, kostki brukow, małej architektur, nawierzchni z kostki, poręcz, stojaków rower
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5cea-b3d1-8e35-2a2b-3b0001da99c5
 
-### [A] Polska – Urządzenia medyczne – Zakup Rezonansu wraz z pracami adaptacyjnymi pomieszczeń na I piętrze w pawilonie A dla potrzeb montażu rezonansu i pomieszczeń pomocniczych w Centrum Zdrowia Mazowsza Zachodniego Sp. z o. o. w Żyrardowie
-- Branża: metal
-- Źródło: TED · Zamawiający: Centrum Zdrowia Mazowsza Zachodniego sp. z o. o. (Żyrardów, mazowieckie)
-- Termin ofert: **2027-01-04+01:00** · opublikowano: 2026-11-27
-- CPV: 33100000, 33113000, 33110000, 45000000, 45100000, 45110000
-- Dopasowanie: stolarka i ślusarka budowlana
-- Link: https://ted.europa.eu/pl/notice/-/detail/827436-2026
-
 ### [A] Polska – Roboty budowlane – Rozbudowa trybuny głównej wraz z wieżyczką sędziowską, zadaszeniem oraz oświetleniem toru żużlowego
 - Branża: metal
 - Źródło: TED · Zamawiający: GRUDZIĄDZKI KLUB MOTOCYKLOWY SPÓŁKA AKCYJNA (Grudziądz, kujawsko-pomorskie)
@@ -1629,37 +1477,14 @@ w Celestynowie
 - Dopasowanie: instalowanie konstrukcji metalowych, stolarka i ślusarka budowlana, konstrukcji metalow, poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c3d-87ec-377a-2a2b-3b0001da8f6b
 
-### [A] Polska – Roboty budowlane w zakresie budowy linii energetycznych – Przebudowa sieci elektroenergetycznych na potrzeby ogólnodostępnych stacji ładowania dużych mocy w formule zaprojektuj – wybuduj, w m. Gdańsk ul. Lubowidzka 33, w m. Kowale ul. Energetyczna 17
-- Branża: metal + nawierzchnie
-- Źródło: TED · Zamawiający: ENERGA-OPERATOR S.A. (Gdańsk, pomorskie)
-- Termin ofert: **2027-01-05+01:00** · opublikowano: 2026-11-26
-- CPV: 45231400, 71320000, 71355000, 71354000, 45233250, 45231400
-- Dopasowanie: nawierzchnie (poza drogami), kowal, geokrat, kostki brukow, ogrodzen
-- Link: https://ted.europa.eu/pl/notice/-/detail/821453-2026
-
-### [A] Polska – Usługi w zakresie napraw i konserwacji kotłów grzewczych – HYDRODYNAMICZNE MYCIE KOSZY OBROTOWYCH PODGRZEWACZY POWIETRZA KOTŁÓW W ENEA WYTWARZANIE SP. Z O.O. W LOKALIZACJI ŚWIERŻE GÓRNE – UMOWA 3-LETNIA
+### [A] Świadczenie w okresie od 1 lutego 2027 roku do 31 grudnia 2027 roku usług transportu uczniów niepełnosprawnych do i z jednostek oświatowych.
 - Branża: metal
-- Źródło: TED · Zamawiający: Enea Wytwarzanie Sp. z o.o. z siedzibą w Świerżach Górnych (Świerże Górne, mazowieckie)
-- Termin ofert: **2027-01-05+01:00** · opublikowano: 2026-11-26
-- CPV: 50531100, 50531100, 50531100, 50531100
-- Dopasowanie: konserwacj, koszy
-- Link: https://ted.europa.eu/pl/notice/-/detail/821730-2026
-
-### [A] Polska – Usługi transportu odpadów – Odbieranie odpadów komunalnych z terenu nieruchomości, na których zamieszkują i nie zamieszkują mieszkańcy, położonych w granicach administracyjnych Gminy Miasta Gdańska oraz ich transport do Zakładu Utylizacyjnego Sp. z o.o. w Gdańsku – Sektory I-V.
-- Branża: metal
-- Źródło: TED · Zamawiający: Gmina Miasta Gdańska (Gdańsk, pomorskie)
-- Termin ofert: **2027-01-05+01:00** · opublikowano: 2026-11-26
-- CPV: 90512000, 90511000, 90513100, 90500000, 34928480, 90512000
-- Dopasowanie: meble miejskie, wyposażenie dróg
-- Link: https://ted.europa.eu/pl/notice/-/detail/821857-2026
-
-### [A] Polska – Roboty budowlane w zakresie ścieżek rowerowych – Zaprojektowanie i budowa drogi dla pieszych i rowerów przy drodze gminnej
-- Branża: metal + nawierzchnie
-- Źródło: TED · Zamawiający: Gmina Zakroczym (Zakroczym, mazowieckie)
-- Termin ofert: **2027-01-05+01:00** · opublikowano: 2026-11-26
-- CPV: 45233162, 71320000, 45110000, 45233330, 45233222, 45231400
-- Dopasowanie: układanie chodników, ścieżki rowerowe, rowerow, małej architektur
-- Link: https://ted.europa.eu/pl/notice/-/detail/822947-2026
+- Źródło: BZP · Zamawiający: Gminny Zespół Oświaty w Chojnicach (Chojnice, pomorskie)
+- Termin ofert: **2027-01-05 11:00** · opublikowano: 2026-12-28 11:08
+- Wartość: 485363,88 PLN
+- CPV: 60130000
+- Dopasowanie: niepełnospraw
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64d2-eeb3-ce59-2a2b-3b0001dadae7
 
 ### [A] Polska – Usługi w zakresie konserwacji i wsparcia systemów – Świadczenie usług serwisowych dla urządzeń produkcji Cisco używanych w jednostkach PGL LP
 - Branża: metal
@@ -1790,6 +1615,14 @@ w Celestynowie
 - Dopasowanie: tablic
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6024-e79c-ed75-2a2b-3b0001dac0c7
 
+### [A] „Kompleksowe odbieranie i zagospodarowanie odpadów komunalnych z domków letniskowych oraz innych nieruchomości wykorzystywanych na cele rekreacyjno-wypoczynkowe z terenu Gminy Chodecz w 2027 roku.”
+- Branża: metal + nawierzchnie
+- Źródło: BZP · Zamawiający: MIASTO I GMINA CHODECZ (Chodecz, kujawsko-pomorskie)
+- Termin ofert: **2027-01-07 08:00** · opublikowano: 2026-12-28 11:34
+- CPV: 90500000, 90511000, 90512000, 90513100
+- Dopasowanie: zagospodarowan, ogrodzen
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64d6-8021-6021-2a2b-3b0001dadb93
+
 ### [A] Budowa infrastruktury rowerowej wzdłuż ulicy Wojska Polskiego  oraz     rozszczelnienie wysp kontrolujących ruch w Bydgoszczy
 - Branża: metal
 - Źródło: BZP · Zamawiający: Zarząd Dróg Miejskich i Komunikacji Publicznej w Bydgoszczy (Bydgoszcz, kujawsko-pomorskie)
@@ -1845,14 +1678,6 @@ w Celestynowie
 - CPV: 45316100, 45000000, 45111200, 45231400, 45310000, 45311100, 45311200, 45314300, 31520000, 45314320, 32323500, 35125300, 51314000
 - Dopasowanie: boisk, poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df602f-2365-92e8-2a2b-3b0001dac31a
-
-### [A] Polska – Usługi związane z odpadami – ,,Odbiór, transport i zagospodarowanie odpadów o kodzie 19 12 10 - odpady palne (paliwo alternatywne preRDF) poprzez ich odzysk i/lub recykling”
-- Branża: nawierzchnie
-- Źródło: TED · Zamawiający: "ZAKŁAD UNIESZKODLIWIANIA ODPADÓW KOMUNALNYCH RUDNO SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ" (Rudno, warmińsko-mazurskie)
-- Termin ofert: **2027-01-07+01:00** · opublikowano: 2026-11-25
-- CPV: 90500000, 90533000, 90512000, 90500000
-- Dopasowanie: zagospodarowan
-- Link: https://ted.europa.eu/pl/notice/-/detail/817991-2026
 
 ### [A] Polska – Usługi w zakresie konserwacji systemu komunikacji – Serwis i wsparcie techniczne systemu VTS dla PGE Toruń S.A. (część systemowa)
 - Branża: metal
@@ -2161,14 +1986,6 @@ o pojemności 500 m3 łącznie z podłączeniem technologicznym do istniejących
 - Dopasowanie: kontener, koszy, poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60d2-6162-7aa3-2a2b-3b0001dacb35
 
-### [A] Polska – Roboty budowlane w zakresie budowy wodociągów i rurociągów do odprowadzania ścieków – Budowa sieci wodociągowej DN 100 mm L=753,5 m w ul. Hufcowej, ul. Sztygarów, ul. Chylickiej na terenie Dzielnicy Wawer m.st. Warszawy.
-- Branża: metal
-- Źródło: TED · Zamawiający: Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji w m. st. Warszawie S.A. (Warszawa, mazowieckie)
-- Termin ofert: **2027-01-11+01:00** · opublikowano: 2026-11-25
-- CPV: 45231300, 45111000
-- Dopasowanie: rurociąg
-- Link: https://ted.europa.eu/pl/notice/-/detail/817824-2026
-
 ### [A] Polska – Usługi obróbki i usuwania odpadów, które nie są niebezpieczne – Usługa dalszego zagospodarowania odpadów w procesie odzysku - półproduktu do produkcji paliwa alternatywnego (kod odpadu 19 12 12) pochodzącego z odpadów zmieszanych.
 - Branża: nawierzchnie
 - Źródło: TED · Zamawiający: Przedsiębiorstwo Gospodarki Komunalnej w Płońsku Sp. z o.o. (Płońsk, mazowieckie)
@@ -2476,14 +2293,6 @@ w ramach Budżetu Obywatelskiego 2024 oraz 2025
 - Dopasowanie: zagospodarowan
 - Link: https://ted.europa.eu/pl/notice/-/detail/885806-2026
 
-### [A] Polska – Roboty budowlane w zakresie budowy rurociągów, linii komunikacyjnych i elektroenergetycznych, autostrad, dróg, lotnisk i kolei; wyrównywanie terenu – Projekt i budowa obwodnicy Kowalewa Pomorskiego w ciągu drogi krajowej nr 15
-- Branża: metal
-- Źródło: TED · Zamawiający: Generalna Dyrekcja Dróg Krajowych i Autostrad (Bydgoszcz, kujawsko-pomorskie)
-- Termin ofert: **2027-01-12+02:00** · opublikowano: 2026-11-27
-- CPV: 45230000, 45110000, 45120000, 45220000, 45310000, 45340000
-- Dopasowanie: ogrodzenia, barierki, sprzęt ochronny, kowal, rurociąg, ogrodzen
-- Link: https://ted.europa.eu/pl/notice/-/detail/824705-2026
-
 ### [A] Polska – Roboty budowlane – Remont zbiornika reaktora biologicznego znajdującego się na terenie Zakładu „Południe” przy ul. Sytej 190/192 w Warszawie, Dzielnica Wilanów, z podziałem na etapy.
 - Branża: metal
 - Źródło: TED · Zamawiający: Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji w m. st. Warszawie S.A. (Warszawa, mazowieckie)
@@ -2573,6 +2382,14 @@ w ramach Budżetu Obywatelskiego 2024 oraz 2025
 - Dopasowanie: instalowanie konstrukcji metalowych, zagospodarowan, geokrat, konstrukcji metalow, kostki brukow, ocynkowan, ogrodzen, pochyln, poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60e4-95b5-fa3e-2a2b-3b0001dace42
 
+### [A] Rozbudowa drogi gminnej ul. Chłopskiej w miejscowości Pępowo
+- Branża: nawierzchnie
+- Źródło: BZP · Zamawiający: Gmina Żukowo (Żukowo, pomorskie)
+- Termin ofert: **2027-01-14 08:00** · opublikowano: 2026-12-28 13:41
+- CPV: 45233140, 45100000, 45233120, 45233222, 45316110, 45314000, 45232130, 45247110
+- Dopasowanie: układanie chodników
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64e8-3c87-e0a4-2a2b-3b0001daded0
+
 ### [A] Budowa kompleksu sportowego Orlik 2025 przy ul. Wejherowskiej w Gowinie
 - Branża: nawierzchnie
 - Źródło: BZP · Zamawiający: Gmina Wejherowo (Wejherowo, pomorskie)
@@ -2596,6 +2413,14 @@ w ramach Budżetu Obywatelskiego 2024 oraz 2025
 - CPV: 45000000, 45233253, 45233250, 43325000, 43327000
 - Dopasowanie: nawierzchnie (poza drogami), nawierzchnie dróg dla pieszych, zagospodarowan, kostki betonow, małej architektur, poręcz, wiat
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60dc-c371-c281-2a2b-3b0001daccfc
+
+### [A] Termomodernizacja budynku dydaktycznego w II Liceum Ogólnokształcącym w Starogardzie Gdańskim
+- Branża: metal + nawierzchnie
+- Źródło: BZP · Zamawiający: POWIAT STAROGARDZKI (Starogard Gdański, pomorskie)
+- Termin ofert: **2027-01-14 09:00** · opublikowano: 2026-12-28 08:20
+- CPV: 45000000, 45111300, 45443000, 45262100, 45421100, 45442100, 45261210, 45321000, 45421146, 45432110, 45233250, 45342000
+- Dopasowanie: nawierzchnie (poza drogami), stolarka i ślusarka budowlana, wznoszenie ogrodzeń
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64bb-6505-f851-2a2b-3b0001dad6b1
 
 ### [A] Wymiana stolarki okiennej i drzwiowej wraz z robotami towarzyszącymi i innymi drobnymi robotami budowlanymi dotyczącymi stolarki okiennej i drzwiowej (...)
 - Branża: metal
@@ -2712,6 +2537,15 @@ GMINA JABŁONNA
 - Dopasowanie: roboty konstrukcyjne, stolarka i ślusarka budowlana, zagospodarowanie terenu, pochyln
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6028-7706-1f15-2a2b-3b0001dac1aa
 
+### [A] Przebudowa drogi powiatowej nr 2339C Żnin – Ostrówce – Szczepanowo 
+od km 0+000 do km 2+000, dł. 2,0 km
+- Branża: nawierzchnie
+- Źródło: BZP · Zamawiający: Zarząd Dróg Powiatowych w Żninie z siedzibą w Podgórzynie (Żnin, kujawsko-pomorskie)
+- Termin ofert: **2027-01-15 08:00** · opublikowano: 2026-12-28 13:34
+- CPV: 45000000, 45233140, 45111200, 45233220, 45233222, 45232130, 45231300, 45233290
+- Dopasowanie: układanie chodników, kostki betonow, nawierzchni z kostki
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64e7-5896-4db8-2a2b-3b0001dadeae
+
 ### [A] „Przebudowa drogi wewnętrznej w miejscowości Stary Sumin”
 - Branża: metal + nawierzchnie
 - Źródło: BZP · Zamawiający: Gmina Cekcyn (Cekcyn, kujawsko-pomorskie)
@@ -2752,6 +2586,14 @@ GMINA JABŁONNA
 - Dopasowanie: stolarka i ślusarka budowlana, poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60dc-da74-9fae-2a2b-3b0001dacd00
 
+### [A] Termomodernizacja świetlicy wiejskiej w Lubieszewie gmina Nowy Dwór Gdański
+- Branża: metal + nawierzchnie
+- Źródło: BZP · Zamawiający: Gmina Nowy Dwór Gdański (Nowy Dwór Gdański, pomorskie)
+- Termin ofert: **2027-01-15 09:00** · opublikowano: 2026-12-28 12:39
+- CPV: 45000000, 45223210, 45300000, 45400000, 45421000, 45111291, 45111200
+- Dopasowanie: roboty konstrukcyjne, stolarka i ślusarka budowlana, zagospodarowanie terenu, pochyln, poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64df-9813-d00a-2a2b-3b0001dadd46
+
 ### [A] Mazurska Pętla Rowerowa - Etap II - Budowa drogi rowerowej - odcinek K na terenie Powiatu Mrągowskiego
 - Branża: metal
 - Źródło: BZP · Zamawiający: Powiat Mrągowski (Mrągowo, warmińsko-mazurskie)
@@ -2767,14 +2609,6 @@ GMINA JABŁONNA
 - CPV: 45233260, 45233120
 - Dopasowanie: drogi dla pieszych
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60ca-43af-32db-2a2b-3b0001dac9d6
-
-### [A] Polska – Usługi ochrony przeciwpożarowej – Świadczenie usług konserwacji, przeglądów okresowych instalacji i urządzeń sygnalizacji alarmu pożaru oraz urządzeń z nimi związanych w Gmachu Wydziału Matematyki i Nauk Informacyjnych Politechniki Warszawskiej
-- Branża: metal
-- Źródło: TED · Zamawiający: Politechnika Warszawska (Warszawa, mazowieckie)
-- Termin ofert: **2027-01-15+01:00** · opublikowano: 2026-11-27
-- CPV: 75251110, 31625200, 31625100, 75251110, 31625200, 31625100
-- Dopasowanie: konserwacj
-- Link: https://ted.europa.eu/pl/notice/-/detail/826633-2026
 
 ### [A] Polska – Usługi gospodarki odpadami – usługa odbioru i dalszego zagospodarowania odpadów
 - Branża: nawierzchnie
@@ -2936,6 +2770,14 @@ GMINA JABŁONNA
 - Dopasowanie: roboty konstrukcyjne, stolarka i ślusarka budowlana, konstrukcji stalow
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5f46-7ee8-a4a0-2a2b-3b0001daaa66
 
+### [A] Przebudowa kompleksów sportowych „Moje Boisko – Orlik 2012” na terenie gminy Mogilno
+- Branża: metal
+- Źródło: BZP · Zamawiający: MOGILNO SPORT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ (Mogilno, kujawsko-pomorskie)
+- Termin ofert: **2027-01-18 10:00** · opublikowano: 2026-12-28 12:23
+- CPV: 45212220
+- Dopasowanie: boisk, ogrodzen, piłkochwyt
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64dd-6c3f-d43f-2a2b-3b0001dadcdb
+
 ### [A] Polska – Implanty ortopedyczne – Dostawy endoprotez oraz innych implantów ortopedycznych do magazynu szpitala przez okres 24 miesięcy
 - Branża: metal
 - Źródło: TED · Zamawiający: Samodzielny Publiczny Szpital Kliniczny im. Prof. A. Grucy CMKP (Otwock, mazowieckie)
@@ -3055,6 +2897,14 @@ GMINA JABŁONNA
 - CPV: 50000000, 50700000, 44190000, 44411000, 31500000, 50000000
 - Dopasowanie: konserwacj
 - Link: https://ted.europa.eu/pl/notice/-/detail/899046-2026
+
+### [A] Polska – Roboty w zakresie naprawy dróg – „Naprawy (remonty) nawierzchni utwardzonych dróg i chodników, remonty oznakowania pionowego i poziomego ulic miasta Iławy zarządzanych przez Burmistrza Miasta Iławy w roku 2027
+- Branża: nawierzchnie
+- Źródło: TED · Zamawiający: GMINA MIEJSKA IŁAWA (Iława, warmińsko-mazurskie)
+- Termin ofert: **2027-01-18+01:00** · opublikowano: 2026-12-28
+- CPV: 45233142, 45233222, 45233221, 45233000, 45233290, 34992200
+- Dopasowanie: układanie chodników, chodnik, nawierzchni
+- Link: https://ted.europa.eu/pl/notice/-/detail/904218-2026
 
 ### [A] Rozbudowa instalacji wentylacji mechanicznej dla hali widowiskowo-sportowej URANIA w Olsztynie przy Al. Marszałka Józefa Piłsudskiego 44
 - Branża: metal
@@ -3355,6 +3205,14 @@ GMINA JABŁONNA
 - Dopasowanie: konserwacj
 - Link: https://ted.europa.eu/pl/notice/-/detail/898840-2026
 
+### [A] Polska – Usługi w zakresie napraw i konserwacji pojazdów silnikowych i podobnego sprzętu oraz podobne usługi – Świadczenie usług serwisowych na lata 2027-2029 dla pojazdów służbowych będących w dyspozycji CBA na terenie Bydgoszczy, Krakowa i Lublina
+- Branża: metal
+- Źródło: TED · Zamawiający: Centralne Biuro Antykorupcyjne (Warszawa, kujawsko-pomorskie)
+- Termin ofert: **2027-01-22+01:00** · opublikowano: 2026-12-28
+- CPV: 50110000, 50110000, 50110000, 50110000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/904023-2026
+
 ### [A] Polska – Usługi w zakresie napraw i konserwacji maszyn – Serwisowanie wirówek sedymentacyjnych GEA Westfalia w Zakładzie „Południe”
 - Branża: metal
 - Źródło: TED · Zamawiający: Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji w m. st. Warszawie S.A. (Warszawa, mazowieckie)
@@ -3427,6 +3285,46 @@ GMINA JABŁONNA
 - Dopasowanie: meble miejskie, wyposażenie dróg, nierdzewn
 - Link: https://ted.europa.eu/pl/notice/-/detail/890126-2026
 
+### [A] Polska – Bransoletki identyfikacyjne – Zakup i sukcesywna dostawa druków szpitalnych, papieru, wizytówek, opasek i etykiet laboratoryjnych
+- Branża: nawierzchnie
+- Źródło: TED · Zamawiający: Państwowy Instytut Medyczny Ministerstwa Spraw Wewnętrznych i Administracji (Warszawa, mazowieckie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 22455100, 30190000, 30197644, 30199730, 22852100, 30192000
+- Dopasowanie: opasek
+- Link: https://ted.europa.eu/pl/notice/-/detail/903567-2026
+
+### [A] Polska – Usługi naprawcze i konserwacyjne – Wykonywanie usług konserwacji budynków internatowych i kwater internatowych znajdujących się w obszarze działania Oddziału Terenowego Warmińsko - Mazurskiego
+- Branża: metal
+- Źródło: TED · Zamawiający: AMW Towarzystwo Budownictwa Społecznego "KWATERA" Sp. z o.o. (Warszawa, warmińsko-mazurskie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 50000000, 50700000, 44190000, 44411000, 31500000, 50000000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/903778-2026
+
+### [A] Polska – Usługi w zakresie napraw i konserwacji instalacji budynkowych – Świadczenie usług w zakresie wykonywania prac konserwacyjnych, drobnych – bieżących napraw oraz prowadzenia pogotowia technicznego w zasobach administrowanych przez ZGM Toruń.
+- Branża: metal
+- Źródło: TED · Zamawiający: Zakład Gospodarki Mieszkaniowej (Toruń, kujawsko-pomorskie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 50700000, 50700000, 50700000, 50700000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/903841-2026
+
+### [A] Polska – Usługi w zakresie napraw i konserwacji centralnego ogrzewania – Wykonywanie usługi konserwacji węzłów cieplnych w budynkach mieszkalnych i internatowych znajdujących się w obszarze działania Oddziału Terenowego Warmińsko - Mazurskiego.
+- Branża: metal
+- Źródło: TED · Zamawiający: AMW Towarzystwo Budownictwa Społecznego "KWATERA" Sp. z o.o. (Warszawa, warmińsko-mazurskie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 50720000, 50700000, 44620000, 50720000, 50720000, 50720000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/904336-2026
+
+### [A] Polska – Usługi naprawcze i konserwacyjne – Wykonywanie usług konserwacji nieruchomości zabudowanych położonych przy ul. Tymiankowej 5, 7, 9, 11, 13, 15 w Osielsku
+- Branża: metal
+- Źródło: TED · Zamawiający: AMW Towarzystwo Budownictwa Społecznego "KWATERA" Sp. z o.o. (Warszawa, kujawsko-pomorskie)
+- Termin ofert: **2027-01-26+01:00** · opublikowano: 2026-12-28
+- CPV: 50000000, 50700000, 44190000, 44411000, 31500000, 50000000
+- Dopasowanie: konserwacj
+- Link: https://ted.europa.eu/pl/notice/-/detail/904640-2026
+
 ### [A] Polska – Usługi w zakresie napraw i konserwacji taboru kolejowego – Wykonanie trzech kampanii napraw okresowych na 4-tym poziomie utrzymania 14 elektrycznych zespołów trakcyjnych serii ED74
 - Branża: metal
 - Źródło: TED · Zamawiający: "PKP Intercity" S.A. (Warszawa, mazowieckie)
@@ -3491,6 +3389,14 @@ GMINA JABŁONNA
 - Dopasowanie: osłon
 - Link: https://ted.europa.eu/pl/notice/-/detail/887292-2026
 
+### [A] Polska – Usługi wywozu odpadów – Odbiór, transport i zagospodarowanie odpadów komunalnych z nieruchomości zamieszkałych z terenu Gminy Wolanów
+- Branża: nawierzchnie
+- Źródło: TED · Zamawiający: Gmina Wolanów (Wolanów, mazowieckie)
+- Termin ofert: **2027-01-29+01:00** · opublikowano: 2026-12-28
+- CPV: 90511000, 90000000, 90512000, 90513100, 90500000, 90533000
+- Dopasowanie: zagospodarowan
+- Link: https://ted.europa.eu/pl/notice/-/detail/904764-2026
+
 ### [A] Polska – Słoneczne moduły fotoelektryczne – Dostawa i montaż hybrydowych instalacji fotowoltaicznych z magazynami energii oraz Systemem Zarządzania Eksploatacją i Energią dla obiektów Zakładu Obsługi Komunalnej w Ostródzie- etap II
 - Branża: metal
 - Źródło: TED · Zamawiający: Gmina Ostróda (Ostróda, warmińsko-mazurskie)
@@ -3538,6 +3444,14 @@ GMINA JABŁONNA
 - CPV: 45330000, 45330000
 - Dopasowanie: magazyn, ogrodzen, zbiornik, małej architektur
 - Link: https://ted.europa.eu/pl/notice/-/detail/899649-2026
+
+### [A] Modernizacja ul. Cichej w Stasim Lesie
+- Branża: metal + nawierzchnie
+- Źródło: BZP · Zamawiający: Miasto i Gmina Serock (Serock, mazowieckie)
+- Termin ofert: **2027-02-05 10:30** · opublikowano: 2026-12-28 12:52
+- CPV: 45233123, 45111200, 45233200, 45233140, 45233120, 45100000, 45233220, 45233222, 45233000, 45233150
+- Dopasowanie: różne nawierzchnie, układanie chodników, brukarsk, ogrodzen
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64e1-689b-31e6-2a2b-3b0001dadda4
 
 ### [A] Polska – Roboty budowlane – Budowa Infrastruktury Wodno-Kanalizacyjnej, w tym instalacji zaopatrzenia w wodę, oczyszczenia i odprowadzenia ścieków na potrzeby budowy obiektów pierwszej w Polsce Elektrowni Jądrowej w lokalizacji Lubiatowo-Kopalino
 - Branża: metal
@@ -3667,14 +3581,6 @@ GMINA JABŁONNA
 - Dopasowanie: kowal
 - Link: https://ted.europa.eu/pl/notice/-/detail/885134-2026
 
-### [B] Polska – Urządzenia medyczne – Dostawy asortymentu wielorazowego na okres 24 miesięcy - sprawa nr Z/95/PN/26
-- Branża: metal
-- Źródło: TED · Zamawiający: Regionalny Szpital Specjalistyczny im. dr Władysława Biegańskiego (Grudziądz, kujawsko-pomorskie)
-- Termin ofert: **2026-12-04+01:00** · opublikowano: 2026-11-27
-- CPV: 33100000, 33100000, 33100000, 33100000, 33100000, 33100000
-- Dopasowanie: spawa
-- Link: https://ted.europa.eu/pl/notice/-/detail/826784-2026
-
 ### [B] Polska – Jednorazowe, niechemiczne artykuły medyczne i hematologiczne – Sukcesywna dostawa pieluchomajtek na potrzeby pacjentów zakładów wchodzących w skład Stołecznego Centrum Opiekuńczo-Leczniczego Sp. z o.o. w Warszawie
 - Branża: metal
 - Źródło: TED · Zamawiający: Stołeczne Centrum Opiekuńczo-Lecznicze Sp. z o.o. (Warszawa, mazowieckie)
@@ -3682,14 +3588,6 @@ GMINA JABŁONNA
 - CPV: 33141000, 33141000
 - Dopasowanie: poręcz
 - Link: https://ted.europa.eu/pl/notice/-/detail/846249-2026
-
-### [B] Polska – Produkty farmaceutyczne – „Dostawa płynów infuzyjnych, roztworów leczniczych oraz produktów do żywienia dojelitowego i pozajelitowego”
-- Branża: metal
-- Źródło: TED · Zamawiający: Szpital Kliniczny Ministerstwa Spraw Wewnętrznych i Administracji z Warmińsko-Mazurskim Centrum Onkologii w Olsztynie (OLSZTYN, warmińsko-mazurskie)
-- Termin ofert: **2026-12-08+01:00** · opublikowano: 2026-11-26
-- CPV: 33600000, 33692000, 33692510, 33692200, 33693000, 33692000
-- Dopasowanie: molo
-- Link: https://ted.europa.eu/pl/notice/-/detail/823559-2026
 
 ### [B] Polska – Produkty farmaceutyczne – „Dostawa płynów infuzyjnych, roztworów leczniczych oraz produktów do żywienia dojelitowego i pozajelitowego”
 - Branża: metal
@@ -3714,111 +3612,6 @@ GMINA JABŁONNA
 - CPV: 39154000, 31200000, 31000000, 32321200, 32321300, 32322000
 - Dopasowanie: gablot
 - Link: https://ted.europa.eu/pl/notice/-/detail/842566-2026
-
-### [B] Polska – Roboty budowlane – Projekt, budowa i przebudowa drogi krajowej nr 60 na odcinku Gostynin-Płock w podziale na dwa odcinki: Odcinek 1. Projekt, budowa i przebudowa drogi krajowej nr 60 na odcinku Gostynin-Płock od km ok. 52+357 do km ok. 55+737 oraz od km ok. 59+011 do km ok. 61+900; Odcinek 
-- Branża: metal
-- Źródło: TED · Zamawiający: Generalna Dyrekcja Dróg Krajowych i Autostrad (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-18+01:00** · opublikowano: 2026-11-26
-- CPV: 45000000, 45233000, 45200000, 45220000, 45200000, 45221120
-- Dopasowanie: ogrodzen
-- Link: https://ted.europa.eu/pl/notice/-/detail/823096-2026
-
-### [B] Remont toalet w budynku kasowo-sanitarnym Muzeum Zamkowego w Malborku - II postępowanie
-- Branża: metal
-- Źródło: BZP · Zamawiający: MUZEUM ZAMKOWE W MALBORKU (Malbork, pomorskie)
-- Termin ofert: **2026-12-28 08:00** · opublikowano: 2026-12-07 10:46
-- CPV: 45000000, 45232460, 45310000
-- Dopasowanie: poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df544f-59c6-ae93-70de-230001fc4750
-
-### [B] Modernizacja źródeł ciepła oraz instalacji CO, CWU i Cyrkulacji zasilanych pompami ciepła  z instalacją PV w budynkach mieszkalnych wielorodzinnych będących własnością Miasta Włocławek
-- Branża: metal
-- Źródło: BZP · Zamawiający: Administracja Zasobów Komunalnych (Włocławek, kujawsko-pomorskie)
-- Termin ofert: **2026-12-28 08:00** · opublikowano: 2026-12-08 13:15
-- CPV: 45315100, 45262212, 45300000, 09331200, 45331100, 45330000
-- Dopasowanie: poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df552d-4782-7e20-70de-2300016263d9
-
-### [B] Przebudowa drogi gminnej nr 070138C w miejscowości Płużnica – etap II
-- Branża: nawierzchnie
-- Źródło: BZP · Zamawiający: Gmina Płużnica (Płużnica, kujawsko-pomorskie)
-- Termin ofert: **2026-12-28 08:00** · opublikowano: 2026-12-09 11:01
-- CPV: 45233140, 45111200, 45111300, 45233220, 45233290, 45233292
-- Dopasowanie: kostki betonow, kostki brukow, kostki kamienn, nawierzchni z kostki
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df55e3-b5fb-c9a9-70de-23000162712c
-
-### [B] Realizacja usługi polegającej na prowadzeniu stacjonarnego Punktu Selektywnego Zbierania Odpadów Komunalnych (PSZOK) dla mieszkańców z terenu Gminy Żabia Wola na rok 2027
-- Branża: metal
-- Źródło: BZP · Zamawiający: GMINA ŻABIA WOLA (Żabia Wola, mazowieckie)
-- Termin ofert: **2026-12-28 08:00** · opublikowano: 2026-12-17 19:52
-- CPV: 90500000, 90533000
-- Dopasowanie: poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c77-3b1c-f0e6-2a2b-3b0001da92ca
-
-### [B] Usługi ochrony fizycznej osób i mienia wraz z obsługą i nadzorem nad środkami ochrony elektronicznej w z Prokuratury Regionalnej w Warszawie przy ul.  Krakowskie Przedmieście 25/Kozia 1 i Trębacka 4
-- Branża: metal
-- Źródło: BZP · Zamawiający: Prokuratura Regionalna w Warszawie (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-28 09:00** · opublikowano: 2026-12-03 13:12
-- CPV: 79710000, 98341120
-- Dopasowanie: poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df513f-09d9-9280-70de-230001fc2a22
-
-### [B] Remont i termomodernizacja budynku komunalnego wraz z budową wewnętrznej instalacji gazowej, ul. Koniecpolskiego 15 w Sztumie na działce nr 230/4 obręb ewidencyjny 2-Sztum, jedn. ewid. Sztum-M.
-- Branża: metal
-- Źródło: BZP · Zamawiający: Gmina Sztum (Sztum, pomorskie)
-- Termin ofert: **2026-12-28 09:00** · opublikowano: 2026-12-10 12:34
-- CPV: 45331100, 45332200, 45440000, 45321000, 45400000
-- Dopasowanie: poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df56b9-ed4c-86d2-2a2b-3b00011e763c
-
-### [B] Rozbudowa drogi powiatowej nr 2337W relacji Szreńsk - Ratowo - Radzanów na odcinku od km 0+066 do km 0+580 (ulica Feliksa Szreńskiego w Szreńsku)
-- Branża: metal + nawierzchnie
-- Źródło: BZP · Zamawiający: POWIAT MŁAWSKI (Mława, mazowieckie)
-- Termin ofert: **2026-12-28 09:00** · opublikowano: 2026-12-11 13:54
-- CPV: 45100000, 45111200, 45232452, 45233320
-- Dopasowanie: kostki brukow, poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df578e-4f62-7634-2a2b-3b00011e895e
-
-### [B] Dzierżawa urządzeń, wdrożenie Centralnego Systemu Wydruku (CSW) oraz świadczenie usług eksploatacyjnych i serwisowych
-- Branża: metal
-- Źródło: BZP · Zamawiający: Zarząd Mienia Skarbu Państwa (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-28 09:00** · opublikowano: 2026-12-17 07:06
-- Wartość: 259672,00 PLN
-- CPV: 51620000
-- Dopasowanie: poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c0c-45ab-1ca9-2a2b-3b0001da8554
-
-### [B] Zakup biletów miesięcznych dla uczniów szkół podstawowych i dzieci z oddziałów przedszkolnych, prowadzonych przez Gminę Mrozy w roku 2027 w ramach przewozów regularnych.
-- Branża: metal
-- Źródło: BZP · Zamawiający: GMINA MROZY (Mrozy, mazowieckie)
-- Termin ofert: **2026-12-28 09:00** · opublikowano: 2026-12-17 09:50
-- CPV: 60112000
-- Dopasowanie: poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5c23-3dc8-1a0a-2a2b-3b0001da89b5
-
-### [B] Budowa pętli autobusowej w Parzniewie przy ul. Przyszłości
-- Branża: metal + nawierzchnie
-- Źródło: BZP · Zamawiający: Gmina Brwinów (Brwinów, mazowieckie)
-- Termin ofert: **2026-12-28 11:00** · opublikowano: 2026-12-08 11:55
-- CPV: 45233120
-- Dopasowanie: kostki betonow, poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5522-2894-0994-70de-23000162611a
-
-### [B] „Zakup i dostawa worków do selektywnej zbiórki odpadów komunalnych”
-- Branża: metal
-- Źródło: BZP · Zamawiający: ,,ZAKŁAD GOSPODARKI KOMUNALNEJ GMINY SIEDLCE" SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ (Chodów, mazowieckie)
-- Termin ofert: **2026-12-28 11:00** · opublikowano: 2026-12-16 11:48
-- CPV: 18930000
-- Dopasowanie: poręcz
-- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df5b6a-8127-0324-2a2b-3b0001da7b4a
-
-### [B] Polska – Usługi zawodowe w branży gazowniczej – Diagnostyka gazociągów tłokami pomiarowymi (zamówienie podzielone na 12 części) II
-- Branża: metal
-- Źródło: TED · Zamawiający: Operator Gazociągów Przesyłowych GAZ-SYSTEM S.A. (Warszawa, mazowieckie)
-- Termin ofert: **2026-12-28+01:00** · opublikowano: 2026-11-27
-- CPV: 76100000, 76100000, 76100000, 76100000, 76100000, 76100000
-- Dopasowanie: płot
-- Link: https://ted.europa.eu/pl/notice/-/detail/824637-2026
 
 ### [B] Zbiorowe zaopatrzenie w wodę i zbiorowe odprowadzenie ścieków na terenie Gminy  Sadlinki
 - Branża: metal
@@ -3966,14 +3759,6 @@ GMINA JABŁONNA
 - Dopasowanie: poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6025-8722-094a-2a2b-3b0001dac0f9
 
-### [B] Polska – Usługi leśnictwa – Wykonanie usług z zakresu ochrony ekosystemów leśnych i nieleśnych na terenie Kampinoskiego Parku Narodowego w 2027 r.
-- Branża: metal
-- Źródło: TED · Zamawiający: Kampinoski Park Narodowy (Izabelin, mazowieckie)
-- Termin ofert: **2027-01-04+01:00** · opublikowano: 2026-11-26
-- CPV: 77200000, 77200000, 77200000, 77200000, 77200000, 77200000
-- Dopasowanie: ogrodzen
-- Link: https://ted.europa.eu/pl/notice/-/detail/821828-2026
-
 ### [B] WYMIANA WINDY W MOSIR EŁK
 - Branża: metal
 - Źródło: BZP · Zamawiający: Gmina Miasto Ełk (Ełk, warmińsko-mazurskie)
@@ -4031,6 +3816,14 @@ GMINA JABŁONNA
 - Dopasowanie: poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df55e0-08a1-0299-70de-230001627063
 
+### [B] Zarządzanie obiektem sportowo-rekreacyjnym STOCZNIOWIEC w Płocku; MOSiR 17/2026
+- Branża: metal
+- Źródło: BZP · Zamawiający: Miejski Ośrodek Sportu i Rekreacji Płock Sp. z o.o. (Płock, mazowieckie)
+- Termin ofert: **2027-01-07 11:00** · opublikowano: 2026-12-28 10:11
+- CPV: 70330000, 70332000
+- Dopasowanie: poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64cb-027f-d70e-2a2b-3b0001dad987
+
 ### [B] Roboty budowlane polegające na wymianie instalacji elektrycznych w zamieszkałych lokalach mieszkalnych, użytkowych, częściach wspólnych budynków oraz nieruchomościach gruntowych w Gdańsku.
 - Branża: metal
 - Źródło: BZP · Zamawiający: Gdańskie Nieruchomości (Gdańsk, pomorskie)
@@ -4038,14 +3831,6 @@ GMINA JABŁONNA
 - CPV: 45000000, 45310000
 - Dopasowanie: poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60fd-2eaa-0132-2a2b-3b0001dad142
-
-### [B] Polska – Roboty budowlane – Wykonanie robót budowlano-montażowych dla zadania: „Budowa GPZ Dźwierzuty”
-- Branża: metal
-- Źródło: TED · Zamawiający: ENERGA-OPERATOR S.A. (Gdańsk, warmińsko-mazurskie)
-- Termin ofert: **2027-01-07+01:00** · opublikowano: 2026-11-26
-- CPV: 45000000, 51000000, 71000000, 45100000, 45110000, 45111000
-- Dopasowanie: furtk, ogrodzen
-- Link: https://ted.europa.eu/pl/notice/-/detail/820965-2026
 
 ### [B] Remont drogi wojewódzkiej nr 740 w km 1+185 do km 3+253, gmina Zakrzew, powiat radomski, województwo mazowieckie – nr postępowania 248/26
 - Branża: metal
@@ -4314,6 +4099,30 @@ i rowerów
 - Dopasowanie: brukarsk, poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df60c9-26e2-d9ad-2a2b-3b0001dac9af
 
+### [B] Wykonanie audytów efektywności energetycznej dla budynków przy ul. Pasteura 5 w Malborku, ul. Australijskiej 1 w Gdyni oraz ul. Narutowicza 1 w Ustce, ...
+- Branża: metal
+- Źródło: BZP · Zamawiający: Agencja Mienia Wojskowego (Warszawa, mazowieckie)
+- Termin ofert: **2027-01-13 09:00** · opublikowano: 2026-12-28 07:44
+- CPV: 71314300
+- Dopasowanie: poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64b6-569a-3a08-2a2b-3b0001dad5f6
+
+### [B] Rozbudowa Brodnickiego Domu Kultury o sale widowiskowo-teatralną
+- Branża: metal
+- Źródło: BZP · Zamawiający: Gmina Miasta Brodnicy (Brodnica, kujawsko-pomorskie)
+- Termin ofert: **2027-01-13 09:00** · opublikowano: 2026-12-28 12:33
+- CPV: 45000000, 45100000, 45330000, 45400000, 45310000
+- Dopasowanie: konstrukcji stalow
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64de-c9a9-6130-2a2b-3b0001dadd20
+
+### [B] Modernizacja lądowiska dla śmigłowców przy Szpitalnym Oddziale Ratunkowym w Zespole Opieki Zdrowotnej w Brodnicy
+- Branża: metal
+- Źródło: BZP · Zamawiający: Zespół Opieki Zdrowotnej w Brodnicy (Brodnica, kujawsko-pomorskie)
+- Termin ofert: **2027-01-13 09:00** · opublikowano: 2026-12-28 13:09
+- CPV: 45000000, 45220000, 45310000, 45450000, 34997200, 35110000
+- Dopasowanie: poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64e3-d8e7-c20d-2a2b-3b0001dade13
+
 ### [B] Budowa drogi na odcinku od Strzelewa do Zielonczyna - etap I
 - Branża: metal + nawierzchnie
 - Źródło: BZP · Zamawiający: GMINA SICIENKO (Sicienko, kujawsko-pomorskie)
@@ -4412,6 +4221,14 @@ wraz z budową bieżni pełnowymiarowej i infrastrukturą”
 - Dopasowanie: poręcz
 - Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df6030-cafe-696e-2a2b-3b0001dac37a
 
+### [B] Wymiana instalacji elektrycznych w lokalach mieszkalnych AMW OReg. Gdynia
+- Branża: metal
+- Źródło: BZP · Zamawiający: Agencja Mienia Wojskowego (Warszawa, mazowieckie)
+- Termin ofert: **2027-01-19 09:00** · opublikowano: 2026-12-28 09:19
+- CPV: 45310000
+- Dopasowanie: poręcz
+- Link: https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df64c3-b5f3-c9a5-2a2b-3b0001dad800
+
 ### [B] Remont kanalizacji w kanale technicznym budynku przy ul. Oczapowskiego 5 w Olsztynie.
 - Branża: metal
 - Źródło: BZP · Zamawiający: UNIWERSYTET WARMIŃSKO – MAZURSKI W OLSZTYNIE (Olsztyn, warmińsko-mazurskie)
@@ -4496,14 +4313,14 @@ wraz z budową bieżni pełnowymiarowej i infrastrukturą”
 
 | Źródło | Status | Szczegóły |
 |---|---|---|
-| BZP | OK | pobrano 260, pasuje 27 |
-| TED | OK | pobrano 368, pasuje 23 |
+| BZP | OK | pobrano 141, pasuje 13 |
+| TED | OK | pobrano 94, pasuje 8 |
 | Gmina Ostróda (BIP) | OK | 317 linków, pasuje 0 |
 | Gmina Miejska Ostróda | OK | 169 linków, pasuje 0 |
 | Powiat Ostródzki (BIP) | OK | 217 linków, pasuje 0 |
 | RDLP Olsztyn (platformazakupowa) | OK | 14 linków, pasuje 0 |
 | Urząd Marszałkowski Warmii i Mazur (BIP) | BŁĄD | https://bip.warmia.mazury.pl – <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl. |
 | Miasto Olsztyn (BIP) | OK | 377 linków, pasuje 0 |
-| Zarząd Dróg Wojewódzkich Olsztyn | BŁĄD | https://zdw.olsztyn.pl – HTTP Error 403: Forbidden |
+| Zarząd Dróg Wojewódzkich Olsztyn | OK | 101 linków, pasuje 0 |
 
 A = zakres w CPV/tytule · S = znalezione na stronie gminy/powiatu · B = zakres tylko w treści (sprawdź przedmiar)
