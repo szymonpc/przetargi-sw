@@ -2340,6 +2340,13 @@
   "bzp:08df6735-4a88-4b50-2a2b-3b0001db1989",
   "bzp:08df6738-4649-c66a-2a2b-3b0001db19ec",
   "bzp:08df673a-5fae-59d3-2a2b-3b0001db1a35",
+  "bzp:08df673c-bcec-6ecb-2a2b-3b0001db1a78",
+  "bzp:08df6742-10f2-fd9f-2a2b-3b0001db1ad4",
+  "bzp:08df6745-1039-f3c0-2a2b-3b0001db1b12",
+  "bzp:08df6746-eab8-3574-2a2b-3b0001db1b50",
+  "bzp:08df6748-36dc-53ec-2a2b-3b0001db1b57",
+  "bzp:08df674c-60a5-4168-2a2b-3b0001db1b7a",
+  "bzp:08df674f-8224-20ed-2a2b-3b0001db1b85",
   "ted:681558-2026",
   "ted:681611-2026",
   "ted:681656-2026",
@@ -3448,12 +3455,12 @@
   "www:cbbae31035212071"
  ],
  "strony": {
-  "https://bip.gminaostroda.pl": "2026-12-31T12:47:00.818136+00:00",
+  "https://bip.gminaostroda.pl": "2027-01-01T13:16:45.648054+00:00",
   "https://www.ostroda.pl": "2026-12-31T12:47:05.656501+00:00",
-  "https://bipspostroda.warmia.mazury.pl": "2026-12-31T12:47:09.719773+00:00",
-  "https://platformazakupowa.pl/pn/rdlp_olsztyn": "2026-12-31T12:47:11.804158+00:00",
-  "https://bip.olsztyn.eu": "2026-12-31T12:47:27.255478+00:00",
-  "https://zdw.olsztyn.pl": "2026-12-31T12:47:29.650875+00:00"
+  "https://bipspostroda.warmia.mazury.pl": "2027-01-01T13:17:01.023099+00:00",
+  "https://platformazakupowa.pl/pn/rdlp_olsztyn": "2027-01-01T13:17:03.268648+00:00",
+  "https://bip.olsztyn.eu": "2027-01-01T13:17:18.379977+00:00",
+  "https://zdw.olsztyn.pl": "2027-01-01T13:17:20.608642+00:00"
  },
- "ostatni_przeglad": "2026-12-31T12:45:56.342588+00:00"
+ "ostatni_przeglad": "2027-01-01T13:16:04.831773+00:00"
 }
